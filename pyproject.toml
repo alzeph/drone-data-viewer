@@ -1,0 +1,15 @@
+[project]
+name = "drone-data-viewer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "folium>=0.20.0",
+    "pandas>=3.0.3",
+    "yattag>=1.16.1",
+]
+
+[project.scripts]
+d2v = "main:main"
+drone-data-viewer = "main:main"
